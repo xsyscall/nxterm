@@ -225,7 +225,7 @@ int main(int argc, char* argv[]) {
 
     NXTHUD hud;
     nxterm_hud_secure_copy(hud.tl_text, "nxterm");
-    nxterm_hud_secure_copy(hud.tl_text, NXGREEN "READY" NXWHITE;
+    nxterm_hud_secure_copy(hud.tl_text, NXGREEN "READY" NXWHITE);
     nxterm_hud_secure_copy(hud.tl_text, "Nintendo Switch");
     nxterm_hud_secure_copy(hud.tl_text, NXTERM_VERSION);
 
